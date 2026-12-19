@@ -1,6 +1,6 @@
 # Weekly dependency updates, grouped so each ecosystem opens one pull
-# request a week for minor and patch updates and one for majors. Security updates still arrive as soon as they are
-# published.
+# request a week for minor and patch updates and one for majors. Security
+# updates still arrive as soon as they are published.
 version: 2
 updates:
   - package-ecosystem: npm
